@@ -8,4 +8,7 @@ Python是一门简洁、优雅的语言，丰富的第三方库能让我们很�
 ![](https://github.com/Hunter9418/picture.io/blob/master/codephoto/002.png)
 ## 方法一：包管理器（推荐）
 Python有个专门管理第三方库的网站[PyPI](https://pypi.org/)。跟很多的编程语言一样，Python也有包管理器，通过包管理器我们能很方便安装或者卸载第三方库。使用pip或easy_install安装包会自动搜索pypi上最新的包，自动下载安装。如果安装其他的库，只需要将requests换成其他名字即可
+
 `pip install requests`
+`easy_install requests`
+
